@@ -544,6 +544,7 @@ Only use skills from trusted sources. **A malicious skill's instructions or bund
 | Claude Skills Hub | [claudeskills.info](https://claudeskills.info/) | Smaller, editor-curated directory: good if you want fewer, vetted options over sheer volume |
 | Skills Playground | [skillsplayground.com](https://skillsplayground.com/) | Combined skills + MCP server directory |
 | skills.sh | [skills.sh](https://skills.sh/) | Marketplace + manager that lets an agent browse and self-install skills from within a session |
+| MyCrew | [join-mycrew.com](https://join-mycrew.com/) | Task-based marketplace for downloadable Claude skills, with examples and free or paid listings. |
 
 ---
 
